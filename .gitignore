@@ -1,0 +1,8 @@
+backend/results/
+Huge_dataset/
+*.jpg
+*.png
+*.jpeg
+*.pt
+*.pth
+node_modules/
